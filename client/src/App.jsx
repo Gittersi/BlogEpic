@@ -1,13 +1,6 @@
 import { useEffect, useState } from "react";
-import {
-  BrowserRouter,
-  Link,
-  Navigate,
-  Route,
-  Routes,
-  useNavigate,
-  useParams
-} from "react-router-dom";
+import { BrowserRouter, Link, Navigate, Route, Routes, useNavigate, useParams }
+  from "react-router-dom";
 
 import { apiRequest } from "./api";
 import { AuthProvider, useAuth } from "./AuthContext";
@@ -18,7 +11,7 @@ function Navbar() {
   return (
     <nav className="navbar">
       <Link to="/" className="brand">
-        BlogSpace
+        BlogEpic
       </Link>
 
       <div>
